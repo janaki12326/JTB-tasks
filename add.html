@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sum</title>
+</head>
+<body>
+    <h2>Sum of two numbers </h2>
+    <input type="number" id="firstNo" placeholder="enter first number">
+    <input type="number" id="secondNo" placeholder="enter second number"><br><br>
+    <input type="number" id="result" placeholder="result"><br><br>
+    <button onclick="add()">add</button>
+
+    <script>
+        function add() {
+      let first = Number(document.getElementById("firstNo").value);
+      let second = Number(document.getElementById("secondNo").value);
+      let sum = first + second;
+
+      document.getElementById("result").value = sum;
+      console.log(`${first} + ${second} = ${sum}`);
+    }
+           </script>
+</body>
+</html>
