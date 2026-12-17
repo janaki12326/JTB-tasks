@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cards</title>
+    <style>
+        
+        .card{
+            padding:16px;
+            border-radius: 8px;
+            font-weight: bold;            
+        }
+
+        .red{
+            background-color: red;
+        }
+
+        .blue{
+            background-color: blue;
+        }
+
+        .orange{
+            background-color: orange;
+        }
+
+    </style>
+</head>
+<body>
+    <p class="card">Card One</p>
+    <p class="card">Card Two</p>
+    <p class="card">Card Three</p>
+
+
+<script>
+    let cards =document.querySelectorAll(".card");
+
+    cards[0].classList.add("red");
+    cards[1].classList.add("blue")
+    cards[2].classList.add("orange");
+
+    console.log(cards.length);
+</script>
+</body>
+</html>
