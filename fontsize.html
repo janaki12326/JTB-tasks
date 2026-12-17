@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fontsize</title>
+    <style>
+             button {
+            background-color: blue;
+            color: aliceblue;
+            font-size: 28px;
+            width: 60px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <P id="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem odio fugiat doloremque
+        explicabo ipsam molestias enim velit voluptatem repellat earum?</P>
+    <button id="inc">A+</button>
+    <button id="dec">A-</button>
+
+    <script>
+        let fontsize = 16;
+
+        function updatesize() {
+            let para = document.getElementById("text");
+            para.style.fontSize = fontsize + "px";
+        }
+
+        document.querySelector("#inc").addEventListener("click", () => {
+            fontsize =fontsize+2;
+            updatesize();
+        });
+
+        document.querySelector("#dec").addEventListener("click", () => {
+            if(fontsize>6){
+            fontsize =fontsize - 2;
+            updatesize();
+            }
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>
